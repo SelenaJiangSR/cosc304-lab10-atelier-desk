@@ -1,0 +1,7 @@
+COSC 304 Lab 7 - Bonus features
+
+1. Cart editing (+5 option): showcart.jsp lets customers change quantities or remove products. updatecart.jsp applies the changes.
+2. Customer password validation (+5 option): checkout.jsp requests a password; order.jsp checks it against the matching customer record before creating an order.
+3. Appearance options: header.jsp adds navigation to products, orders and cart; listprod.jsp adds category filtering and improved formatting; showcart.jsp improves cart formatting. style.css provides a consistent layout across the main pages.
+
+The course caps all bonus credit at 10 marks total.

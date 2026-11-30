@@ -23,7 +23,7 @@ Purchased products expose a review form on their detail page. The server rejects
 
 ## 3. Administrator
 
-Log out, then sign in as `arnold` using the administrator password in the local, untracked `.env` file. The original seed password is disabled for administrator login on the public site. The **Admin dashboard** shows total sales by date and a bar chart. **Orders and shipping** lists orders; choose **Ship from main warehouse** to create a shipment and decrease inventory. Order #1 has sufficient seeded inventory. Order #3 demonstrates the insufficient-stock message. **Inventory** edits stock quantities. **Manage products** adds, updates and deletes products when no order references them. **Reset demo database** restores the initial dataset after confirmation.
+Log out, then sign in as `arnold` using the administrator password supplied privately with the Canvas submission. The password is stored in the student's local, untracked `.env` file; the original seed password is disabled for administrator login on the public site. The **Admin dashboard** shows total sales by date and a bar chart. **Orders and shipping** lists orders; choose **Ship from main warehouse** to create a shipment and decrease inventory. Order #1 has sufficient seeded inventory. Order #3 demonstrates the insufficient-stock message. **Inventory** edits stock quantities. **Manage products** adds, updates and deletes products when no order references them. **Reset demo database** restores the initial dataset after confirmation.
 
 ![Administrator dashboard and chart](screenshots/admin.png)
 

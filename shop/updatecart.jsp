@@ -1,7 +1,7 @@
 <%@ page import="java.util.HashMap,java.util.ArrayList" %>
 <%
     if (!"POST".equalsIgnoreCase(request.getMethod())) {
-        response.sendRedirect("showcart.jsp");
+        response.sendRedirect(request.getContextPath() + "/showcart.jsp");
         return;
     }
 
@@ -29,8 +29,8 @@
         }
         if (productList.isEmpty()) session.removeAttribute("productList");
         else session.setAttribute("productList", productList);
-        response.sendRedirect(invalidQuantity ? "showcart.jsp?error=quantity" : "showcart.jsp");
+        response.sendRedirect(request.getContextPath() + (invalidQuantity ? "/showcart.jsp?error=quantity" : "/showcart.jsp"));
     } else {
-        response.sendRedirect("showcart.jsp");
+        response.sendRedirect(request.getContextPath() + "/showcart.jsp");
     }
 %>

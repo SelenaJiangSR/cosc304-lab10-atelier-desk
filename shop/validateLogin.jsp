@@ -3,7 +3,7 @@
 <%@ include file="passwordUtil.jsp" %>
 <%
     if (!"POST".equalsIgnoreCase(request.getMethod())) {
-        response.sendRedirect("login.jsp");
+        response.sendRedirect(request.getContextPath() + "/login.jsp");
         return;
     }
     String username = request.getParameter("username");
@@ -43,5 +43,5 @@
         if (session.getAttribute("loginMessage") == null)
             session.setAttribute("loginMessage", "Incorrect username or password.");
     }
-    response.sendRedirect(valid ? "index.jsp" : "login.jsp");
+    response.sendRedirect(request.getContextPath() + (valid ? "/index.jsp" : "/login.jsp"));
 %>

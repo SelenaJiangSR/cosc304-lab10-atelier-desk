@@ -1,5 +1,5 @@
 <%
     session.removeAttribute("authenticatedUser");
     session.removeAttribute("authenticatedCustomerId");
-    response.sendRedirect("index.jsp");
+    response.sendRedirect(request.getContextPath() + "/index.jsp");
 %>

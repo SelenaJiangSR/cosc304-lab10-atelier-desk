@@ -38,5 +38,5 @@
     }
 
     session.setAttribute("productList", productList);
-    response.sendRedirect("showcart.jsp");
+    response.sendRedirect(request.getContextPath() + "/showcart.jsp");
 %>

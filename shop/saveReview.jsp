@@ -42,8 +42,8 @@
             insert.setString(4, comment.trim());
             insert.executeUpdate();
         }
-        response.sendRedirect("product.jsp?id=" + productId + "&review=saved");
+        response.sendRedirect(request.getContextPath() + "/product.jsp?id=" + productId + "&review=saved");
     } catch (SQLException e) {
-        response.sendRedirect("product.jsp?id=" + productId + "&review=duplicate");
+        response.sendRedirect(request.getContextPath() + "/product.jsp?id=" + productId + "&review=duplicate");
     }
 %>

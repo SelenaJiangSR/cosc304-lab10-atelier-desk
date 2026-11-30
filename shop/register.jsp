@@ -23,7 +23,7 @@
           session.setAttribute("authenticatedCustomerId", keys.getInt(1));
           session.setAttribute("isAdmin", false);
         }
-        response.sendRedirect("customer.jsp"); return;
+        response.sendRedirect(request.getContextPath() + "/customer.jsp"); return;
       } catch (SQLException e) { error = "Username already exists or account could not be created."; }
       catch (Exception e) { error = "Account could not be created."; }
     }

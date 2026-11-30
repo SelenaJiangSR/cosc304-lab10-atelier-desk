@@ -18,11 +18,13 @@ COSC304_APP_PORT=8086 COSC304_SQL_PORT=1436 COSC304_APP_CONTAINER=cosc304-lab10-
 
 Open **http://localhost:8086/shop/**. The database initializes from `ddl/SQLServer_orderdb.ddl` on a fresh Docker volume. After changing the DDL with an existing volume, sign in as admin and use **Reset demo database**, or remove the *Lab 10 project volume* and start again. Reset deletes data created after initialization.
 
-The local site URL is `http://localhost:8086/shop/`. **Public site URL:** pending deployment. Cloud hosting is optional in the assignment and is not claimed here.
+The local site URL is `http://localhost:8086/shop/`. **Public site URL:** https://cosc304finalproject.netlify.app/shop/ . The public URL is available only while this computer, Docker Desktop, and the ngrok tunnel remain running.
 
 ### Deployment compatibility
 
 This version needs Tomcat to execute JSP pages and SQL Server to store data. Importing the repository directly into Netlify will not run that backend. Netlify's [server runtime](https://docs.netlify.com/build/server/get-started/) uses Node.js. A public Netlify URL can proxy to the Docker stack through an HTTPS tunnel while this computer, Docker Desktop, and the tunnel remain running. The backend still runs on this computer.
+
+To bring the public site back after a restart, open Docker Desktop, then run `sh start-public-site.sh` from this directory and leave that Terminal window open. The script uses a local ngrok binary in `.local/ngrok` and the account token saved in the local ngrok configuration. Neither the binary nor the token is committed to GitHub. The assigned ngrok domain is fixed, so the Netlify URL stays the same when the tunnel restarts. When the Mac sleeps or is off, the public URL cannot reach Tomcat.
 
 ## Demo accounts
 
@@ -47,7 +49,7 @@ New passwords use salted PBKDF2 hashes. The original Lab 9 seeded customer accou
 
 ## Submission guide
 
-Submit the URL of a repository containing this project and documentation on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Replace the pending public site URL and AI conversation link below if you publish or share them before submission.
+Submit the URL of a repository containing this project and documentation on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Add the AI conversation link below if you share it before submission.
 
 ## AI and internet sources
 

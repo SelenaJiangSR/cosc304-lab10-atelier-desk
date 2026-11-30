@@ -4,4 +4,4 @@ Atelier Desk extends the Lab 9 Java/JSP and SQL Server store into a Lab 10 proje
 
 See [the full project report](README-Lab10.md) for setup, feature details, demo accounts, sources, and submission notes. The [feature checklist](docs/FEATURES.md) and [screenshot walkthrough](docs/WALKTHROUGH.md) document the completed work.
 
-This app runs locally with Docker Compose. A public deployment URL is pending.
+The complete JSP and SQL Server app is available at [the public Netlify link](https://cosc304finalproject.netlify.app/shop/) while this computer, Docker Desktop, and the ngrok tunnel are running. See the report for setup and availability details.

@@ -1,0 +1,58 @@
+# COSC 304 Lab 10 — Atelier Desk
+
+## Executive summary
+
+Atelier Desk is a Java/JSP and SQL Server web store for desk accessories, stationery and art supplies. It extends the Lab 9 Java/JSP project. Customers can browse 29 products, search by name or category, inspect an item, build a cart, create an account, place an order with shipping and demo payment details, review purchased items, and see their order history. Administrators can inspect all orders, ship them from the main warehouse, manage products and stock, view daily sales, and restore the demo data. A customer can only review an item they purchased, once per item.
+
+The visual catalog uses locally stored photorealistic JPEG product images generated with OpenAI image generation. The seeded order and product IDs remain compatible with the Lab 9 shipping exercise. Product names, descriptions and categories differ from the instructor's grocery sample. The home page uses sales quantities for best sellers and a signed-in customer's purchased categories for recommendations.
+
+## Run locally
+
+Requires Docker Desktop. From this directory:
+
+```sh
+cp .env.example .env
+# Edit .env and set a private COSC304_DB_PASSWORD before starting.
+COSC304_APP_PORT=8086 COSC304_SQL_PORT=1436 COSC304_APP_CONTAINER=cosc304-lab10-app COSC304_SQL_CONTAINER=cosc304-lab10-db docker compose up -d --build
+```
+
+Open **http://localhost:8086/shop/**. The database initializes from `ddl/SQLServer_orderdb.ddl` on a fresh Docker volume. After changing the DDL with an existing volume, sign in as admin and use **Reset demo database**, or remove the *Lab 10 project volume* and start again. Reset deletes data created after initialization.
+
+The local site URL is `http://localhost:8086/shop/`. **Public site URL:** pending deployment. Cloud hosting is optional in the assignment and is not claimed here.
+
+### Deployment compatibility
+
+This version needs Tomcat to execute JSP pages and SQL Server to store data. Importing the repository directly into Netlify will not run that backend. Netlify's [server runtime](https://docs.netlify.com/build/server/get-started/) uses Node.js. For the full Java/JSP project, deploy the Docker stack on a host that runs containers. A Netlify deployment would require rebuilding the server-side pages and database access with Netlify-supported technology.
+
+## Demo accounts
+
+| Role | Username | Password | Use |
+| --- | --- | --- | --- |
+| Administrator | `arnold` | `304Arnold!` | Dashboard, orders, shipping, products, inventory, reset |
+| Customer | `bobby` | `304Bobby!` | Order history and reviews of purchased products |
+| Customer without orders | `darren` | `304Darren!` | Empty order history |
+
+The checkout page requests a customer ID and password. Seeded IDs are `arnold` = 1, `bobby` = 2 and `darren` = 4. New accounts receive the next ID. Payment fields are a course demo: only the method and last four digits are stored. Do not enter a full card number.
+
+## System features and files
+
+- Catalog search and categories: `shop/listprod.jsp`; dynamic best sellers and recommendations: `shop/index.jsp`.
+- Cart, validation and checkout: `shop/addcart.jsp`, `shop/showcart.jsp`, `shop/updatecart.jsp`, `shop/checkout.jsp`, `shop/order.jsp`.
+- Login, registration and account updates: `shop/validateLogin.jsp`, `shop/register.jsp`, `shop/editAccount.jsp`, `shop/passwordUtil.jsp`.
+- Purchase-gated reviews and stock display: `shop/product.jsp`, `shop/saveReview.jsp`.
+- Admin permissions, sales chart, products, stock and shipping: `shop/adminAuth.jsp`, `shop/admin.jsp`, `shop/adminProducts.jsp`, `shop/inventory.jsp`, `shop/listorder.jsp`, `shop/ship.jsp`.
+- Original catalog data and SQL constraints: `ddl/SQLServer_orderdb.ddl`; product images: `shop/img/product-*.jpg`.
+
+New passwords use salted PBKDF2 hashes. The original Lab 9 seeded accounts retain their course-provided plaintext passwords for compatibility; this demo must not be used as a public production payment system.
+
+## Submission guide
+
+Submit the URL of a repository containing this project and documentation on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Replace the pending public site URL and AI conversation link below if you publish or share them before submission.
+
+## AI and internet sources
+
+- [COSC 304 Lab 10 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab10)
+- [COSC 304 Lab 9 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab9)
+- OpenAI Codex desktop chat used to develop this Lab 10 continuation on 2026-11-30. **Conversation URL: add the share link from this chat before submission.**
+- OpenAI image generation was used in this chat to create the 29 fictional product photos. They are generated illustrations in a photographic style, not photographs of real merchandise.
+- No code from other current or past students was used.

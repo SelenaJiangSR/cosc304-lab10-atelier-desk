@@ -36,7 +36,7 @@ To bring the public site back after a restart, open Docker Desktop, then run `sh
 
 | Role | Username | Password | Use |
 | --- | --- | --- | --- |
-| Administrator | `arnold` | `COSC304_ADMIN_PASSWORD` from the local, untracked `.env` file | Dashboard, orders, shipping, products, inventory, reset |
+| Administrator | `arnold` | Provide `COSC304_ADMIN_PASSWORD` privately with the Canvas submission; the value is in the local, untracked `.env` file | Dashboard, orders, shipping, products, inventory, reset |
 | Customer | `bobby` | `304Bobby!` | Order history and reviews of purchased products |
 | Customer without orders | `darren` | `304Darren!` | Empty order history |
 
@@ -55,7 +55,7 @@ New passwords use salted PBKDF2 hashes. The original Lab 9 seeded customer accou
 
 ## Submission guide
 
-Submit both the [source repository](https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk) and the [live application](https://cosc304finalproject.netlify.app/shop/) on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Keep the Mac awake with Docker Desktop and ngrok running during marking. Add the AI conversation link below if you share it before submission.
+Submit both the [source repository](https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk) and the [live application](https://cosc304finalproject.netlify.app/shop/) on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). If the marker needs to test administrator features, provide the current `COSC304_ADMIN_PASSWORD` from `.env` in the private Canvas submission, never in this public repository. Keep the Mac awake with Docker Desktop and ngrok running during marking. Add the AI conversation link below if you share it before submission.
 
 ## AI and internet sources
 

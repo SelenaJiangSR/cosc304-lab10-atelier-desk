@@ -15,12 +15,21 @@
              PreparedStatement stmt = con.prepareStatement(sql)) {
             stmt.setString(1, username);
             try (ResultSet rs = stmt.executeQuery()) {
-                if (rs.next() && verifyPassword(password, rs.getString("password"))) {
-                    session.setAttribute("authenticatedUser", username);
-                    session.setAttribute("authenticatedCustomerId", rs.getInt("customerId"));
-                    session.setAttribute("isAdmin", rs.getBoolean("isAdmin"));
-                    session.removeAttribute("loginMessage");
-                    valid = true;
+                if (rs.next()) {
+                    boolean admin = rs.getBoolean("isAdmin");
+                    // The sample DDL includes a public administrator password.
+                    // Require the local deployment secret for administrator access.
+                    String storedPassword = admin
+                        ? System.getenv("COSC304_ADMIN_PASSWORD")
+                        : rs.getString("password");
+                    if (storedPassword != null && !storedPassword.isBlank()
+                            && verifyPassword(password, storedPassword)) {
+                        session.setAttribute("authenticatedUser", username);
+                        session.setAttribute("authenticatedCustomerId", rs.getInt("customerId"));
+                        session.setAttribute("isAdmin", admin);
+                        session.removeAttribute("loginMessage");
+                        valid = true;
+                    }
                 }
             }
         } catch (Exception e) {

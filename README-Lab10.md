@@ -1,5 +1,11 @@
 # COSC 304 Lab 10 — Atelier Desk
 
+**Live application:** https://cosc304finalproject.netlify.app/shop/
+
+**Source repository:** https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk
+
+The live application can be opened from another computer in a regular browser without a Netlify or ngrok account. It serves the original Java/JSP and SQL Server application, not a static copy. Its availability depends on this Mac remaining awake with Docker Desktop and the ngrok tunnel running; Netlify provides the public URL and proxies requests to this local backend.
+
 ## Executive summary
 
 Atelier Desk is a Java/JSP and SQL Server web store for desk accessories, stationery and art supplies. It extends the Lab 9 Java/JSP project. Customers can browse 29 products, search by name or category, inspect an item, build a cart, create an account, place an order with shipping and demo payment details, review purchased items, and see their order history. Administrators can inspect all orders, ship them from the main warehouse, manage products and stock, view daily sales, and restore the demo data. A customer can only review an item they purchased, once per item.
@@ -18,7 +24,7 @@ COSC304_APP_PORT=8086 COSC304_SQL_PORT=1436 COSC304_APP_CONTAINER=cosc304-lab10-
 
 Open **http://localhost:8086/shop/**. The database initializes from `ddl/SQLServer_orderdb.ddl` on a fresh Docker volume. After changing the DDL with an existing volume, sign in as admin and use **Reset demo database**, or remove the *Lab 10 project volume* and start again. Reset deletes data created after initialization.
 
-The local site URL is `http://localhost:8086/shop/`. **Public site URL:** https://cosc304finalproject.netlify.app/shop/ . The public URL is available only while this computer, Docker Desktop, and the ngrok tunnel remain running.
+The local site URL is `http://localhost:8086/shop/`. The public site URL is **https://cosc304finalproject.netlify.app/shop/**. The public URL is available only while this computer, Docker Desktop, and the ngrok tunnel remain running.
 
 ### Deployment compatibility
 
@@ -49,7 +55,7 @@ New passwords use salted PBKDF2 hashes. The original Lab 9 seeded customer accou
 
 ## Submission guide
 
-Submit the URL of a repository containing this project and documentation on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Add the AI conversation link below if you share it before submission.
+Submit both the [source repository](https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk) and the [live application](https://cosc304finalproject.netlify.app/shop/) on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). Keep the Mac awake with Docker Desktop and ngrok running during marking. Add the AI conversation link below if you share it before submission.
 
 ## AI and internet sources
 

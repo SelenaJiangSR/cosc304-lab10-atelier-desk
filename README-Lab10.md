@@ -12,7 +12,7 @@ Requires Docker Desktop. From this directory:
 
 ```sh
 cp .env.example .env
-# Edit .env and set a private COSC304_DB_PASSWORD before starting.
+# Edit .env and set private COSC304_DB_PASSWORD and COSC304_ADMIN_PASSWORD values before starting.
 COSC304_APP_PORT=8086 COSC304_SQL_PORT=1436 COSC304_APP_CONTAINER=cosc304-lab10-app COSC304_SQL_CONTAINER=cosc304-lab10-db docker compose up -d --build
 ```
 
@@ -22,13 +22,13 @@ The local site URL is `http://localhost:8086/shop/`. **Public site URL:** pendin
 
 ### Deployment compatibility
 
-This version needs Tomcat to execute JSP pages and SQL Server to store data. Importing the repository directly into Netlify will not run that backend. Netlify's [server runtime](https://docs.netlify.com/build/server/get-started/) uses Node.js. For the full Java/JSP project, deploy the Docker stack on a host that runs containers. A Netlify deployment would require rebuilding the server-side pages and database access with Netlify-supported technology.
+This version needs Tomcat to execute JSP pages and SQL Server to store data. Importing the repository directly into Netlify will not run that backend. Netlify's [server runtime](https://docs.netlify.com/build/server/get-started/) uses Node.js. A public Netlify URL can proxy to the Docker stack through an HTTPS tunnel while this computer, Docker Desktop, and the tunnel remain running. The backend still runs on this computer.
 
 ## Demo accounts
 
 | Role | Username | Password | Use |
 | --- | --- | --- | --- |
-| Administrator | `arnold` | `304Arnold!` | Dashboard, orders, shipping, products, inventory, reset |
+| Administrator | `arnold` | `COSC304_ADMIN_PASSWORD` from the local, untracked `.env` file | Dashboard, orders, shipping, products, inventory, reset |
 | Customer | `bobby` | `304Bobby!` | Order history and reviews of purchased products |
 | Customer without orders | `darren` | `304Darren!` | Empty order history |
 
@@ -43,7 +43,7 @@ The checkout page requests a customer ID and password. Seeded IDs are `arnold` =
 - Admin permissions, sales chart, products, stock and shipping: `shop/adminAuth.jsp`, `shop/admin.jsp`, `shop/adminProducts.jsp`, `shop/inventory.jsp`, `shop/listorder.jsp`, `shop/ship.jsp`.
 - Original catalog data and SQL constraints: `ddl/SQLServer_orderdb.ddl`; product images: `shop/img/product-*.jpg`.
 
-New passwords use salted PBKDF2 hashes. The original Lab 9 seeded accounts retain their course-provided plaintext passwords for compatibility; this demo must not be used as a public production payment system.
+New passwords use salted PBKDF2 hashes. The original Lab 9 seeded customer accounts retain their course-provided plaintext passwords for compatibility. Administrator login uses a separate local secret because the seed password is present in the published SQL script. This demo must not be used as a public production payment system.
 
 ## Submission guide
 

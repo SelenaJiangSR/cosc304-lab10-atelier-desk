@@ -69,6 +69,7 @@ services:
         container_name: ${COSC304_APP_CONTAINER:-cosc304-java}
         environment:
             COSC304_DB_PASSWORD: ${COSC304_DB_PASSWORD:?Set COSC304_DB_PASSWORD in .env}
+            COSC304_ADMIN_PASSWORD: ${COSC304_ADMIN_PASSWORD:?Set COSC304_ADMIN_PASSWORD in .env}
         volumes:
             - ./shop:/usr/local/tomcat/webapps/shop
             - ./ddl:/opt/cosc304/ddl:ro

@@ -25,4 +25,4 @@ This checklist follows the instructor's feature list. Points are **requested**, 
 | Admin | Change order status/ship | 1 | `shop/listorder.jsp`, `shop/ship.jsp` |
 | Admin | Database restore | 1 | `shop/loaddata.jsp` |
 
-**Total requested: 70 points before the course cap.** The source list's conversation URL is pending, so do not assume all three source-list points until it is filled. The course caps the awarded total at 60. The project is locally hosted; the 10 cloud-hosting points are not claimed.
+**Total requested: 70 points before the course cap.** The source list's conversation URL is pending, so do not assume all three source-list points until it is filled. The course caps the awarded total at 60. The application has a [public URL](https://cosc304finalproject.netlify.app/shop/) through Netlify, but Tomcat and SQL Server still run on a local Mac; the 10 cloud-hosting points are not claimed.

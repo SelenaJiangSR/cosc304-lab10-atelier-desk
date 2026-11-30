@@ -1,6 +1,6 @@
 # Marker walkthrough
 
-Start the Docker stack using `README-Lab10.md`, then open `http://localhost:8086/shop/`.
+Open the [public application](https://cosc304finalproject.netlify.app/shop/) from any computer. It works while the host Mac, Docker Desktop, and ngrok tunnel are running. For a local fallback, start the Docker stack using `README-Lab10.md`, then open `http://localhost:8086/shop/`.
 The screenshots were captured during an end-to-end test. The delivered database was then reset to its five original demo orders and no reviews; repeat the steps below to recreate test records.
 
 ## 1. Home and catalog
@@ -23,7 +23,7 @@ Purchased products expose a review form on their detail page. The server rejects
 
 ## 3. Administrator
 
-Log out, then sign in as `arnold` / `304Arnold!`. The **Admin dashboard** shows total sales by date and a bar chart. **Orders and shipping** lists orders; choose **Ship from main warehouse** to create a shipment and decrease inventory. Order #1 has sufficient seeded inventory. Order #3 demonstrates the insufficient-stock message. **Inventory** edits stock quantities. **Manage products** adds, updates and deletes products when no order references them. **Reset demo database** restores the initial dataset after confirmation.
+Log out, then sign in as `arnold` using the administrator password in the local, untracked `.env` file. The original seed password is disabled for administrator login on the public site. The **Admin dashboard** shows total sales by date and a bar chart. **Orders and shipping** lists orders; choose **Ship from main warehouse** to create a shipment and decrease inventory. Order #1 has sufficient seeded inventory. Order #3 demonstrates the insufficient-stock message. **Inventory** edits stock quantities. **Manage products** adds, updates and deletes products when no order references them. **Reset demo database** restores the initial dataset after confirmation.
 
 ![Administrator dashboard and chart](screenshots/admin.png)
 

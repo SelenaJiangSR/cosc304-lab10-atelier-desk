@@ -1,0 +1,15 @@
+[build]
+  publish = "netlify-proxy"
+
+[[redirects]]
+  from = "/"
+  to = "/shop/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/shop/*"
+  to = "https://roast-preplan-avoid.ngrok-free.dev/shop/:splat"
+  status = 200
+  force = true
+  headers = { "ngrok-skip-browser-warning" = "1" }

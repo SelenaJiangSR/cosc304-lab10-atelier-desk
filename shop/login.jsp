@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Log in · Atelier Desk</title>
-  <link rel="stylesheet" href="style.css?v=lab9-smoke-glass">
+  <link rel="stylesheet" href="style.css?v=atelier-logo-1">
   <script src="app.js?v=lab9-shell" defer></script>
 </head>
 <body>

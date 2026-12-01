@@ -62,7 +62,7 @@
     catch (SQLException e) { message = "Unable to save product. Products referenced by orders cannot be deleted."; }
   }
 %>
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manage products · Atelier Desk</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manage products · Atelier Desk</title><link rel="stylesheet" href="style.css?v=atelier-logo-1"><script src="app.js" defer></script></head>
 <body><main class="shell app-shell"><%@ include file="header.jsp" %><div class="workspace"><div class="eyebrow">ADMIN / CATALOG</div><h1>Manage products</h1>
 <% if (message != null) { %><p class="notice"><%= h(message) %></p><% } %>
 <section class="panel"><h2>Add product</h2><form method="post" class="stack" action="adminProducts.jsp">

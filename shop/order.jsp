@@ -16,7 +16,7 @@
   <title>Order · Atelier Desk</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css?v=lab9-smoke-glass">
+  <link rel="stylesheet" href="style.css?v=atelier-logo-1">
   <script src="app.js?v=lab9-shell" defer></script>
 </head>
 <body>

@@ -22,7 +22,7 @@
     catch (SQLException e) { message = "Unable to update inventory."; }
   }
 %>
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inventory · Atelier Desk</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inventory · Atelier Desk</title><link rel="stylesheet" href="style.css?v=atelier-logo-1"><script src="app.js" defer></script></head>
 <body><main class="shell app-shell"><%@ include file="header.jsp" %><div class="workspace">
 <div class="eyebrow">ADMIN / INVENTORY</div><h1>Warehouse stock</h1>
 <% if (message != null) { %><p class="notice"><%= h(message) %></p><% } %>

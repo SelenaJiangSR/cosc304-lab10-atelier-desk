@@ -8,7 +8,8 @@
 <aside class="sidebar" aria-label="Store sidebar">
   <div class="sidebar-head">
     <a class="sidebar-brand" href="index.jsp" data-app-link aria-label="Atelier Desk home">
-      <span><strong>Atelier Desk</strong><small>Selena Jiang</small></span>
+      <img src="img/atelier-desk-logo.png" alt="Atelier Desk" width="188" height="63">
+      <small>Selena Jiang</small>
     </a>
   </div>
   <nav class="side-nav" aria-label="Main navigation">

@@ -29,7 +29,7 @@
     }
   }
 %>
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create account · Atelier Desk</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create account · Atelier Desk</title><link rel="stylesheet" href="style.css?v=atelier-logo-1"><script src="app.js" defer></script></head>
 <body><main class="shell app-shell"><%@ include file="header.jsp" %><div class="workspace"><div class="eyebrow">CUSTOMER ACCOUNT</div><h1>Create account</h1>
 <% if (error != null) { %><p class="error"><%= error %></p><% } %>
 <section class="panel"><form method="post" action="register.jsp" class="stack"><div class="grid-two">

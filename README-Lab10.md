@@ -64,5 +64,5 @@ Upload the [final report PDF](docs/Atelier-Desk-Final-Report.pdf) to Canvas and 
 - [COSC 304 Lab 10 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab10)
 - [COSC 304 Lab 9 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab9)
 - OpenAI Codex desktop chat used to develop this Lab 10 continuation on 2026-11-30. The student has not provided a public conversation URL.
-- OpenAI image generation was used in this chat to create the 29 fictional product photos. They are generated illustrations in a photographic style, not photographs of real merchandise.
+- OpenAI image generation was used in this chat to create the 29 fictional product photos and the Atelier Desk logo. The product photos are generated illustrations in a photographic style, not photographs of real merchandise.
 - No code from other current or past students was used.

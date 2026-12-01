@@ -6,6 +6,8 @@ See [the full project report](README-Lab10.md) for setup, feature details, demo 
 
 **Live site:** [https://cosc304finalproject.netlify.app/shop/](https://cosc304finalproject.netlify.app/shop/)
 
+**Final report PDF:** [docs/Atelier-Desk-Final-Report.pdf](docs/Atelier-Desk-Final-Report.pdf)
+
 **Final report:** [README-Lab10.md](README-Lab10.md)
 
 **Walkthrough:** [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)

@@ -4,6 +4,8 @@
 
 **Source repository:** https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk
 
+**Final report PDF for Canvas:** [docs/Atelier-Desk-Final-Report.pdf](docs/Atelier-Desk-Final-Report.pdf)
+
 The live application can be opened from another computer in a regular browser without a Netlify or ngrok account. It serves the original Java/JSP and SQL Server application, not a static copy. Its availability depends on this Mac remaining awake with Docker Desktop and the ngrok tunnel running; Netlify provides the public URL and proxies requests to this local backend.
 
 ## Executive summary
@@ -55,12 +57,12 @@ New passwords use salted PBKDF2 hashes. The original Lab 9 seeded customer accou
 
 ## Submission guide
 
-Submit both the [source repository](https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk) and the [live application](https://cosc304finalproject.netlify.app/shop/) on Canvas. Include [the feature checklist](docs/FEATURES.md), [the screenshot walkthrough](docs/WALKTHROUGH.md), and [the instructor feature template](docs/developProjectFeatureMarking.docx). If the marker needs to test administrator features, provide the current `COSC304_ADMIN_PASSWORD` from `.env` in the private Canvas submission, never in this public repository. Keep the Mac awake with Docker Desktop and ngrok running during marking. Add the AI conversation link below if you share it before submission.
+Upload the [final report PDF](docs/Atelier-Desk-Final-Report.pdf) to Canvas and paste both the [source repository](https://github.com/SelenaJiangSR/cosc304-lab10-atelier-desk) and the [live application](https://cosc304finalproject.netlify.app/shop/) URLs into the submission comment. The PDF includes the feature list and screenshot walkthrough. If the marker needs to test administrator features, provide the current `COSC304_ADMIN_PASSWORD` from `.env` in the Canvas submission comment, never in this public repository. Keep the Mac awake with Docker Desktop and ngrok running during marking.
 
 ## AI and internet sources
 
 - [COSC 304 Lab 10 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab10)
 - [COSC 304 Lab 9 instructions](https://github.com/rlawrenc/cosc_304/tree/main/labs/lab9)
-- OpenAI Codex desktop chat used to develop this Lab 10 continuation on 2026-11-30. **Conversation URL: add the share link from this chat before submission.**
+- OpenAI Codex desktop chat used to develop this Lab 10 continuation on 2026-11-30. The student has not provided a public conversation URL.
 - OpenAI image generation was used in this chat to create the 29 fictional product photos. They are generated illustrations in a photographic style, not photographs of real merchandise.
 - No code from other current or past students was used.
